@@ -1,0 +1,4 @@
+block_condition,cue_or_advice,n_participants,n_trials,acc_mean,rt_q10_all,rt_q50_all,rt_q90_all
+baseline_no_advice,none,11,614,0.8550488599348535,0.4518435,0.628442,0.8992503000000002
+automated_advice,valid_advice,11,495,0.9050505050505051,0.42807860000000003,0.570355,0.8158988
+automated_advice,invalid_advice,11,126,0.7698412698412699,0.5185685,0.747638,1.0848955

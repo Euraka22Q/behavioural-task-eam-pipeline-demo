@@ -1,0 +1,12 @@
+metric,value,pct_of_raw_trials
+input_file,synthetic_demo_trials.csv,
+task_type,two_choice,
+raw_participants,12,
+raw_trials,1440,100.0
+timeout_or_missing_rt,49,3.403
+fast_rt_below_0.20s,37,2.569
+slow_rt_above_3.00s,0,0.0
+total_trial_level_exclusions,86,5.972
+excluded_participants,1,
+final_clean_participants,11,
+final_clean_trials,1235,85.764
